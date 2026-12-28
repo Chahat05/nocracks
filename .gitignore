@@ -1,0 +1,6 @@
+src/nocracks.egg-info/
+__pycache__/
+*.pyc
+*.duckdb
+.pytest_cache/
+/worlds/

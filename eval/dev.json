@@ -1,0 +1,321 @@
+{
+ "set": "dev",
+ "config": {
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "quirks": [],
+  "n_faults": 4
+ },
+ "summary": {
+  "worlds": 5,
+  "lost_true": 378,
+  "lost_called": 191,
+  "lost_right": 191,
+  "lost_held_back": 187,
+  "abstained": 729,
+  "referrals": 1800,
+  "sent_to_review": 5,
+  "faults_planted": 18,
+  "faults_caught": 18,
+  "faults_caught_late": 0,
+  "false_alarms": 0,
+  "lost_precision": 1.0,
+  "lost_recall": 0.5052910052910053,
+  "lost_recall_when_judged": 1.0,
+  "mean_outcome_accuracy_when_called": 0.9992647058823529,
+  "mean_link_precision": 1.0,
+  "mean_link_recall": 0.9986486332249044
+ },
+ "worlds": [
+  {
+   "seed": 1,
+   "referrals": 360,
+   "link_precision": 1.0,
+   "link_recall": 1.0,
+   "sent_to_review": 1,
+   "outcome_accuracy_when_called": 1.0,
+   "abstained": 168,
+   "lost_true": 74,
+   "lost_called": 21,
+   "lost_right": 21,
+   "lost_precision": 1.0,
+   "lost_recall": 0.28378378378378377,
+   "lost_held_back": 53,
+   "faults_planted": [
+    [
+     "harbor",
+     17,
+     "tz_shift"
+    ],
+    [
+     "lakeside",
+     16,
+     "volume_drop"
+    ],
+    [
+     "pinecrest",
+     9,
+     "duplicate_batch"
+    ],
+    [
+     "pinecrest",
+     9,
+     "schema_drift"
+    ]
+   ],
+   "faults_caught": [
+    [
+     "harbor",
+     17,
+     "tz_shift"
+    ],
+    [
+     "lakeside",
+     16,
+     "volume_drop"
+    ],
+    [
+     "pinecrest",
+     9,
+     "duplicate_batch"
+    ],
+    [
+     "pinecrest",
+     9,
+     "schema_drift"
+    ]
+   ],
+   "faults_caught_late": [],
+   "false_alarms": []
+  },
+  {
+   "seed": 2,
+   "referrals": 360,
+   "link_precision": 1.0,
+   "link_recall": 0.9966101694915255,
+   "sent_to_review": 1,
+   "outcome_accuracy_when_called": 0.9963235294117647,
+   "abstained": 88,
+   "lost_true": 82,
+   "lost_called": 53,
+   "lost_right": 53,
+   "lost_precision": 1.0,
+   "lost_recall": 0.6463414634146342,
+   "lost_held_back": 29,
+   "faults_planted": [
+    [
+     "harbor",
+     18,
+     "tz_shift"
+    ],
+    [
+     "lakeside",
+     14,
+     "null_spike"
+    ],
+    [
+     "pinecrest",
+     11,
+     "duplicate_batch"
+    ],
+    [
+     "pinecrest",
+     17,
+     "schema_drift"
+    ]
+   ],
+   "faults_caught": [
+    [
+     "harbor",
+     18,
+     "tz_shift"
+    ],
+    [
+     "lakeside",
+     14,
+     "null_spike"
+    ],
+    [
+     "pinecrest",
+     11,
+     "duplicate_batch"
+    ],
+    [
+     "pinecrest",
+     17,
+     "schema_drift"
+    ]
+   ],
+   "faults_caught_late": [],
+   "false_alarms": []
+  },
+  {
+   "seed": 3,
+   "referrals": 360,
+   "link_precision": 1.0,
+   "link_recall": 1.0,
+   "sent_to_review": 1,
+   "outcome_accuracy_when_called": 1.0,
+   "abstained": 209,
+   "lost_true": 75,
+   "lost_called": 27,
+   "lost_right": 27,
+   "lost_precision": 1.0,
+   "lost_recall": 0.36,
+   "lost_held_back": 48,
+   "faults_planted": [
+    [
+     "harbor",
+     18,
+     "tz_shift"
+    ],
+    [
+     "harbor",
+     19,
+     "duplicate_batch"
+    ],
+    [
+     "lakeside",
+     10,
+     "stale_feed"
+    ],
+    [
+     "pinecrest",
+     15,
+     "schema_drift"
+    ]
+   ],
+   "faults_caught": [
+    [
+     "harbor",
+     18,
+     "tz_shift"
+    ],
+    [
+     "harbor",
+     19,
+     "duplicate_batch"
+    ],
+    [
+     "lakeside",
+     10,
+     "stale_feed"
+    ],
+    [
+     "pinecrest",
+     15,
+     "schema_drift"
+    ]
+   ],
+   "faults_caught_late": [],
+   "false_alarms": []
+  },
+  {
+   "seed": 4,
+   "referrals": 360,
+   "link_precision": 1.0,
+   "link_recall": 0.9966329966329966,
+   "sent_to_review": 2,
+   "outcome_accuracy_when_called": 1.0,
+   "abstained": 124,
+   "lost_true": 69,
+   "lost_called": 47,
+   "lost_right": 47,
+   "lost_precision": 1.0,
+   "lost_recall": 0.6811594202898551,
+   "lost_held_back": 22,
+   "faults_planted": [
+    [
+     "harbor",
+     15,
+     "tz_shift"
+    ],
+    [
+     "lakeside",
+     8,
+     "stale_feed"
+    ]
+   ],
+   "faults_caught": [
+    [
+     "harbor",
+     15,
+     "tz_shift"
+    ],
+    [
+     "lakeside",
+     8,
+     "stale_feed"
+    ]
+   ],
+   "faults_caught_late": [],
+   "false_alarms": []
+  },
+  {
+   "seed": 5,
+   "referrals": 360,
+   "link_precision": 1.0,
+   "link_recall": 1.0,
+   "sent_to_review": 0,
+   "outcome_accuracy_when_called": 1.0,
+   "abstained": 140,
+   "lost_true": 78,
+   "lost_called": 43,
+   "lost_right": 43,
+   "lost_precision": 1.0,
+   "lost_recall": 0.5512820512820513,
+   "lost_held_back": 35,
+   "faults_planted": [
+    [
+     "harbor",
+     17,
+     "tz_shift"
+    ],
+    [
+     "lakeside",
+     10,
+     "null_spike"
+    ],
+    [
+     "pinecrest",
+     7,
+     "duplicate_batch"
+    ],
+    [
+     "pinecrest",
+     11,
+     "schema_drift"
+    ]
+   ],
+   "faults_caught": [
+    [
+     "harbor",
+     17,
+     "tz_shift"
+    ],
+    [
+     "lakeside",
+     10,
+     "null_spike"
+    ],
+    [
+     "pinecrest",
+     7,
+     "duplicate_batch"
+    ],
+    [
+     "pinecrest",
+     11,
+     "schema_drift"
+    ]
+   ],
+   "faults_caught_late": [],
+   "false_alarms": []
+  }
+ ]
+}

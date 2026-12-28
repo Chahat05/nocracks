@@ -1,0 +1,25 @@
+[project]
+name = "nocracks"
+version = "0.1.0"
+description = "Did every referral turn into a visit? Reconcile intake records with each health system's EHR feed, and never call a referral lost while the feed itself is broken."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Chahat Ajmera"}]
+requires-python = ">=3.10"
+dependencies = ["duckdb>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pillow"]
+
+[project.scripts]
+nocracks = "nocracks.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nocracks = ["*.sql"]
